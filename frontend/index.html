@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta -->
+  <title>Aarya Mahajan — Full-Stack Developer · Computer Vision · AR · Design</title>
+  <meta name="description"
+    content="Portfolio of Aarya Mahajan — aspiring full-stack developer, computer vision & AR explorer, and designer at heart. Building real projects across web, OpenCV, MediaPipe, and creative design." />
+  <meta name="author" content="Aarya Mahajan" />
+  <meta name="keywords" content="Aarya Mahajan, portfolio, full-stack developer, computer vision, AR, OpenCV, MediaPipe, React, JavaScript, web development" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aarya Mahajan — Portfolio" />
+  <meta property="og:description" content="Aspiring Full-Stack Developer · Computer Vision & AR Explorer · Designer at Heart" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aaryamahajan.dev" />
+  <meta property="og:image" content="/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aarya Mahajan — Portfolio" />
+  <meta name="twitter:description" content="Aspiring Full-Stack Developer · Computer Vision & AR Explorer · Designer at Heart" />
+  <meta name="twitter:image" content="/og-image.png" />
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aarya Mahajan",
+    "jobTitle": "Aspiring Full-Stack Developer",
+    "description": "Full-Stack Developer, Computer Vision & AR Explorer, Designer at Heart",
+    "url": "https://aaryamahajan.dev",
+    "sameAs": [
+      "https://github.com/[GITHUB_USERNAME]",
+      "https://linkedin.com/in/[LINKEDIN_USERNAME]"
+    ]
+  }
+  </script>
+
+  <script>
+    // Prevent flash of wrong theme
+    (function () {
+      const t = localStorage.getItem('portfolio-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (t === 'light' || (!t && !prefersDark)) {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-violet-500 focus:text-white focus:rounded">
+    Skip to main content
+  </a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
